@@ -5,7 +5,8 @@ servings: 4–6
 prep_minutes: 15
 source_type: own
 source_name: Josef
-cooked: [2026-12-21]
+image: dish.jpg
+cooked: [2026-12-21, 2026-12-24]
 ---
 
 A crunchy, tangy red cabbage salad with toasted spices, fresh green chilli, citrus and dill. Excellent with samosas, pakoras or as a hot dog topping. Serves 4–6 as a side dish. Allow 30–60 minutes for marinating.
@@ -45,3 +46,5 @@ A crunchy, tangy red cabbage salad with toasted spices, fresh green chilli, citr
 Keeps refrigerated in an airtight container for 3–4 days. The flavour develops overnight, although the cabbage gradually becomes softer.
 
 ## My notes
+
+- 2026-12-24: Cooked for Christmas 2026.
